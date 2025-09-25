@@ -5,10 +5,10 @@ https://github.com/kuldeeps21882/GenAIDriven_InnovateXaction/blob/main/amazonqru
 
 Login in the Workshop:
 
-1. URL: 
+1. URL: https://catalog.us-east-1.prod.workshops.aws/join?access-code=6749-036ed1-a4
 2. Crete AWS Builder ID with your email 
 3. Login into the workshop 
-4. Do Not use your email ID beyond this point.
+4. Do Not use your email ID/Builder Id beyond this point.
 
 Setting Up Amazon Q Developer PRO
 1. Follow the Lab 1 of the workshop. [ Lab 1 - Setting Up Amazon Q Developer ]
