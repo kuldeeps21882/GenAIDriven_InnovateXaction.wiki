@@ -7,6 +7,7 @@ Please Download the ZIP file : https://github.com/kuldeeps21882/GenAIDriven_Inno
 Login in the Workshop:
 
 URL: https://catalog.us-east-1.prod.workshops.aws/join?access-code=f243-082b65-16
+
 Crete AWS Builder ID with your email
 Login into the workshop
 Do Not use your email ID/Builder Id beyond this point.
