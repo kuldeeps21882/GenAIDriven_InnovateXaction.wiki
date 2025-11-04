@@ -2,7 +2,7 @@ GenAIDriven InnovateXAction 04 Nov - 05 Nov 2025
 
 Welcome to the GenAIDriven_InnovateXaction wiki!
 
-Please Download the ZIP file : https://github.com/kuldeeps21882/GenAIDriven_InnovateXaction/blob/main/amazonqrules_v2.zip
+Please Download the ZIP file : https://github.com/kuldeeps21882/GenAIDriven_InnovateXaction/blob/main/amazonqrules.zip
 
 Login in the Workshop:
 
